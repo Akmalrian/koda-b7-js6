@@ -6,5 +6,5 @@ const {id} = data
 console.log(id)
 const {meta : {author : penulis }} = data
 console.log(penulis)
-const{meta : {tags : [akhir,]}} = data
+const{meta : {tags : [akhir]}} = data
 console.log(akhir)
